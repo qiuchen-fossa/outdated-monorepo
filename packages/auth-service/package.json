@@ -13,8 +13,8 @@
     "@fastify/jwt": "5.0.0",
     "bcrypt": "5.0.1",
     "jsonwebtoken": "8.5.1",
-    "@outdated-monorepo/shared-utils": "workspace:*",
-    "@outdated-monorepo/database": "workspace:*"
+    "@outdated-monorepo/shared-utils": "*",
+    "@outdated-monorepo/database": "*"
   },
   "devDependencies": {
     "nodemon": "2.0.20"

@@ -14,8 +14,8 @@
     "helmet": "5.1.0",
     "morgan": "1.9.1",
     "body-parser": "1.19.0",
-    "@outdated-monorepo/shared-utils": "workspace:*",
-    "@outdated-monorepo/database": "workspace:*"
+    "@outdated-monorepo/shared-utils": "*",
+    "@outdated-monorepo/database": "*"
   },
   "devDependencies": {
     "nodemon": "2.0.20"

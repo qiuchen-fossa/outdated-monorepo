@@ -15,7 +15,7 @@
     "chalk": "4.1.2",
     "inquirer": "8.2.0",
     "ora": "5.4.1",
-    "@outdated-monorepo/shared-utils": "workspace:*"
+    "@outdated-monorepo/shared-utils": "*"
   },
   "devDependencies": {
     "@types/inquirer": "8.2.0"
