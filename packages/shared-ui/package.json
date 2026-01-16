@@ -1,0 +1,23 @@
+{
+  "name": "@outdated-monorepo/shared-ui",
+  "version": "1.0.0",
+  "description": "Shared React UI components with outdated dependencies",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "tsc",
+    "storybook": "storybook dev -p 6006"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0"
+  },
+  "dependencies": {
+    "styled-components": "5.3.0",
+    "framer-motion": "6.5.0",
+    "react-icons": "4.4.0"
+  },
+  "devDependencies": {
+    "@storybook/react": "6.5.0",
+    "@types/styled-components": "5.1.26"
+  }
+}
